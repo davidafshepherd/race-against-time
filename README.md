@@ -44,3 +44,11 @@ This project was made with **Unity 2021.1.15f1**. The release requires **Windows
   - [Audio](Assets/Audio) contains the music and sound effects.
 - [Packages](Packages) lists the Unity packages that the game uses.
 - [ProjectSettings](ProjectSettings) contains the Unity project settings.
+
+## Preview
+
+<img width="1920" height="1080" alt="406422796-805c3095-264c-43be-b2b8-698816e4ce9f-rounded" src="https://github.com/user-attachments/assets/7468651f-8cde-45bb-a312-572b9002cdf9" />
+
+<img width="1920" height="1080" alt="406417028-407bdbad-50c6-4d18-a872-5715cc318b53-rounded" src="https://github.com/user-attachments/assets/db4461cf-63ba-42c0-b12e-90ac7425352f" />
+
+<img width="1920" height="1080" alt="406422179-ec7f68e8-eddb-4a35-be7e-993a899d2a23-rounded" src="https://github.com/user-attachments/assets/73af5771-727f-44a0-94c5-098618c1dd4d" />
