@@ -1,0 +1,44 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+
+# Compiled game
+/[Bb]uild/
+/[Bb]uilds/
+
+# User settings
+/[Uu]ser[Ss]ettings/
+
+# Code editor files
+.vs/
+.vscode/
+.idea/
+.gradle/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+
+# Debug symbols and their Unity meta files
+*.pdb
+*.mdb
+*.pdb.meta
+*.mdb.meta
+
+# Crash reports
+sysinfo.txt
+crashlytics-build.properties
+
+# Packaged builds
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# OS files
+Thumbs.db
+.DS_Store
